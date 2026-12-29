@@ -10,6 +10,20 @@ This project cleans the messy employee dataset and produces an analysis-ready CS
 - `scripts/employee_data_cleanup.ipynb` - notebook version of the cleanup
 - `screenshots/` - optional project screenshots
 
+## Files and folders
+
+```text
+crm-data-cleanup-2-real-data/
+├── data/
+│   ├── Messy_Employee_dataset.csv
+│   └── Clean_Employee_dataset.csv
+├── scripts/
+│   ├── clean_employee_data.py
+│   └── employee_data_cleanup.ipynb
+├── screenshots/
+└── README.md
+```
+
 ## Screenshots
 
 - [Notebook cleanup results](screenshots/Screenshot%202026-12-29%20130534.png)
